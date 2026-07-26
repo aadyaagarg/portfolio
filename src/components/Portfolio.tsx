@@ -13,7 +13,7 @@ const PROJECTS: Project[] = [
     type: "Full Stack Web App",
     desc: "A web application that helps users organize job applications, track application status, manage interview schedules, and monitor progress throughout the hiring process.",
     tags: ["React", "Spring Boot", "PostgreSQL"],
-    github: "https://github.com/aadyaagarg/job-application-tracker-api",
+    github: "https://github.com/aadyaagarg/jobtrackr",
     live: "",
   },
   {
